@@ -26,6 +26,7 @@ const baseConfig = {
   responsive: true,
   modeBarButtonsToRemove: ['lasso2d', 'select2d'],
   scrollZoom: true,
+  showSendToCloud: false,
 }
 
 /* ============================================
@@ -362,6 +363,7 @@ export function renderChoropleth(el: HTMLElement) {
       showcountries: true,
       countrycolor: '#242938',
       projection: { type: 'natural earth' },
+      fitbounds: false,
       bgcolor: 'rgba(0,0,0,0)',
     },
     margin: { l: 0, r: 0, t: 0, b: 0 },

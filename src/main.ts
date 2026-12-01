@@ -163,7 +163,7 @@ function homePage(): string {
       <div class="hero-content">
         <div class="hero-text">
           <div class="hero-badges">
-            <span class="hero-badge"><span class="dot pulse-dot"></span> v3.7.0</span>
+            <span class="hero-badge"><span class="dot pulse-dot"></span> v4.3.1</span>
             <span class="hero-badge">MIT</span>
             <span class="hero-badge">zero-dep</span>
           </div>
@@ -432,7 +432,7 @@ Plotly.<span class="fn">newPlot</span>(<span class="str">'gd'</span>, [
               <button class="copy-btn" data-copy="cdn">复制</button>
             </div>
 <pre><code><span class="com">&lt;!-- 引入 Plotly.js --&gt;</span>
-&lt;<span class="kw">script</span> <span class="var">src</span>=<span class="str">"https://cdn.plot.ly/plotly-3.7.0.min.js"</span>&gt;&lt;/<span class="kw">script</span>&gt;
+&lt;<span class="kw">script</span> <span class="var">src</span>=<span class="str">"https://cdn.plot.ly/plotly-4.3.1.min.js"</span>&gt;&lt;/<span class="kw">script</span>&gt;
 
 <span class="com">&lt;!-- 图表容器 --&gt;</span>
 &lt;<span class="kw">div</span> <span class="var">id</span>=<span class="str">"gd"</span>&gt;&lt;/<span class="kw">div</span>&gt;
@@ -453,7 +453,7 @@ Plotly.<span class="fn">newPlot</span>(<span class="str">'gd'</span>, [
             </div>
 <pre><code><span class="com">&lt;!-- 原生 ES6 模块引入 --&gt;</span>
 &lt;<span class="kw">script</span> <span class="var">type</span>=<span class="str">"module"</span>&gt;
-  <span class="kw">import</span> <span class="str">"https://cdn.plot.ly/plotly-3.7.0.min.js"</span>
+  <span class="kw">import</span> <span class="str">"https://cdn.plot.ly/plotly-4.3.1.min.js"</span>
 
   Plotly.<span class="fn">newPlot</span>(<span class="str">"gd"</span>, [
     { <span class="var">y</span>: [<span class="kw">1</span>, <span class="kw">2</span>, <span class="kw">3</span>] }

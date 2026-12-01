@@ -15,6 +15,6 @@
     "vite": "^8.1.4"
   },
   "dependencies": {
-    "plotly.js-dist-min": "^3.7.0"
+    "plotly.js-dist-min": "^4.3.1"
   }
 }

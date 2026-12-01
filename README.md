@@ -62,7 +62,7 @@ var Plotly = require('plotly.js-dist-min')
 
 ```html
 <head>
-    <script src="https://cdn.plot.ly/plotly-3.7.0.min.js" charset="utf-8"></script>
+    <script src="https://cdn.plot.ly/plotly-4.3.1.min.js" charset="utf-8"></script>
 </head>
 <body>
     <div id="gd"></div>
@@ -79,7 +79,7 @@ var Plotly = require('plotly.js-dist-min')
 另外，你也可以考虑在 script 标签中使用[原生 ES6 import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)。
 ```html
 <script type="module">
-    import "https://cdn.plot.ly/plotly-3.7.0.min.js"
+    import "https://cdn.plot.ly/plotly-4.3.1.min.js"
     Plotly.newPlot("gd", [{ y: [1, 2, 3] }])
 </script>
 ```
@@ -89,7 +89,7 @@ Fastly 通过免费的 CDN 服务为 Plotly.js 提供支持。了解更多：<ht
 ### 未压缩版本同样可在 CDN 上获取
 由于非压缩的源文件可能包含 UTF-8 之外的字符，建议在加载这些打包版本时指定 `charset`。
 ```html
-<script src="https://cdn.plot.ly/plotly-3.7.0.js" charset="utf-8"></script>
+<script src="https://cdn.plot.ly/plotly-4.3.1.js" charset="utf-8"></script>
 ```
 
 > 请注意，从 v2 版本起，CDN 上的 "plotly-latest" 输出（例如 https://cdn.plot.ly/plotly-latest.min.js）将不再更新，并停留在最后一个 v1 补丁版本 v1.58.5。因此，若要在 CDN 上使用 plotly.js v2 及更高版本，你必须指定确切的 plotly.js 版本。
